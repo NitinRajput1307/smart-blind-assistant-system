@@ -1,0 +1,4 @@
+opencv-python==4.9.0.80
+numpy==1.26.4
+pytesseract==0.3.10
+RPi.GPIO==0.7.1
