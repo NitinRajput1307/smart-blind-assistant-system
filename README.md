@@ -154,6 +154,7 @@ smart-blind-assistant-system/
   `None` rather than hanging); a few retries before giving up could help in
   noisy environments.
 - No persistent logging yet — useful for debugging missed detections in the field.
+- Nitin Rajput
 
 ## License
 
