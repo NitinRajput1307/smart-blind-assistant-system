@@ -16,7 +16,7 @@ running locally on the Pi, no internet connection required.
 - Runs continuously in a loop, only speaking again when the result changes
   (so it doesn't repeat itself every half second).
 
-## Hardware
+## Hardware 
 
 | Component                  | Notes                                   |
 |-----------------------------|------------------------------------------|
