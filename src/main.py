@@ -14,7 +14,7 @@ Pipeline per loop:
   4. Build a short spoken sentence describing what was found.
   5. Speak it (only if it changed since last loop, to avoid repeating).
 
-See README.md for wiring, setup, and model download instructions.
+See README.md for wiring, setup, and model download instructions. 
 """
 
 import os
